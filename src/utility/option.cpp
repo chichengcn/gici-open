@@ -480,6 +480,7 @@ void loadOptions<AmbiguityResolutionOptions>(
   LOAD_COMMON(min_percentage_fixation_nl);
   LOAD_COMMON(min_percentage_fixation_wl);
   LOAD_COMMON(min_percentage_fixation_uwl);
+  LOAD_COMMON(min_num_satellite_pairs_fixation);
   LOAD_COMMON(ratio);
 
   std::vector<std::string> system_excludes;
